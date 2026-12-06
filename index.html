@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- flowbite -->
+     <script src="https://cdn.jsdelivr.net/npm/flowbite@5.0.0/dist/flowbite.min.js"></script>
+
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- navbar -->
+
+
+
+<nav class=" navbar bg-[#fcfcfc] fixed h-20 w-full z-20 top-0 start-0 border-b border-default">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+  <a href="https://sahulatpak.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
+      <img src="image/sahulat-pakistan.webp" class="h-20" alt="Flowbite Logo" />
+      
+  <div class="flex bg-[#fcfcfc] items-center md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+
+      <button type="button" class="flex text-sm bg-neutral-primary rounded-full md:me-0 focus:ring-4 focus:ring-neutral-tertiary" id="user-menu-button" aria-expanded="false" data-dropdown-toggle="user-dropdown" data-dropdown-placement="bottom">
+        <span class="sr-only">Open user menu</span>
+        <img class="w-10 h-10  rounded-full" src="image/user-profile-icon-flat-style-260nw-2748799073.webp" alt="user photo">
+      </button>
+      <!-- Dropdown menu -->
+      <div class="z-50 hidden bg-[#fcfcfc]  border-default-medium rounded-base shadow-lg w-44" id="user-dropdown">
+        <div class="px-4 py-3 text-bold text-[#076e2b] border-b border-default">
+          <span class="block text-heading font-medium">Joseph McFall</span>
+          <span class="block text-body truncate">name@flowbite.com</span>
+        </div>
+        <ul class="bg-[#fcfcfc] p-2 ml-8 text-sm text-body font-medium" aria-labelledby="user-menu-button">
+          <li>
+            <a href="#" class=" bg-[#fcfcfc]inline-flex items-center text-[#076e2b] w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">healthcare</a>
+          </li>
+          <li>
+            <a href="#" class="inline-flex bg-[#fcfcfc] text-[#076e2b] items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Education</a>
+          </li>
+          <li>
+            <a href="#" class="inline-flex bg-[#fcfcfc] items-center text-[#076e2b] w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">bills</a>
+          </li>
+          <li>
+            <a href="#" class="inline-flex bg-[#fcfcfc] text-[#076e2b] items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Sign out</a>
+          </li>
+        </ul>
+      </div>
+      <button data-collapse-toggle="navbar-user" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-user" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+      </button>
+  </div>
+  <div class="items-center bg-[#fcfcfc] justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-user">
+    <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
+      <li>
+        <a href="#" class="block text-[#076e2b] py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Home</a>
+      </li>
+      <li>
+        <a href="#" class="block text-[#076e2b] py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Health</a>
+      </li>
+      <li>
+        <a href="#" class="block text-[#076e2b] py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Home Services</a>
+      </li>
+      <li>
+        <a href="#" class="block text-[#076e2b] py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent text-[#076e2b] md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Our Team</a>
+      </li>
+      <li>
+        <a href="#" class="block text-[#076e2b] py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Contact</a>
+      </li>
+    </ul>
+  </div>
+  </div>
+</nav>
+
+<br><br><br><br>
+
+<!-- home page -->
+  <section class="text-gray-600 body-font">
+  <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
+    <div class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
+   <div class="flex w-full max-w-lg">
+
+    <input
+        type="text"
+        id="search"
+        placeholder="Search electrician, plumber..."
+        class="flex-1 min-w-0 px-5 py-3 text-gray-700 bg-white border-2 border-[#076e2b] rounded-l-full outline-none placeholder-gray-400"
+    >
+
+    <button
+        class="px-7 py-3 bg-[#076e2b] text-white font-semibold border-2 border-[#076e2b] rounded-r-full hover:bg-[#0d29a5] hover:border-[#0d29a5] transition duration-300">
+        Search
+    </button>
+
+</div>
+<br>
+      <h1 class="title-font sm:text-bold text-3xl mb-4 font-bold text-[#0d29a5] ">"Your Home", Our <span>Responsibility!</span>
+        <br class="hidden lg:inline-block"> <span class="title-font sm:text-bold text-3xl mb-4 font-bold text-[#076e2b]">Your Trusted Partner for Every Home Need.</span>
+      </h1>
+      <p class="mb-8 leading-relaxed  text-[#076e2b]">Welcome to SAHULAT, your trusted destination for all home service needs. We connect you with skilled and reliable professionals who are always
+    ready to make your life easier. Whether you need expert electricians,
+    professional plumbers, home cleaning or maintenance services, we bring
+    everything right to your doorstep. Enjoy a simple booking experience,
+    quality services and complete peace of mind, all in one place.</p>
+      <div class="flex justify-center">
+        <button class="px-7 py-2 bg-[#076e2b] text-white font-semibold border-2 border-[#076e2b] rounded-full hover:bg-[#0d29a5] hover:border-[#0d29a5] transition duration-300 inline-flex  focus:outline-none  rounded text-lg">Search</button>
+      </div>
+    </div>
+    <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6">
+      <img class="object-cover object-center rounded" alt="hero" src="image/elegant-office-watch-decor.avif">
+    </div>
+  </div>
+</section>
+
+
+<!-- service section -->
+
+
+<section class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-col text-center w-full mb-20">
+      <h1 class="text-2xl font-medium title-font mb-4 text-gray-900">OUR TEAM</h1>
+      <p class="lg:w-2/3 mx-auto leading-relaxed text-base">"Our team is a group of passionate, creative, and dedicated individuals working together to deliver the best experience. We believe in teamwork, innovation, and making every project successful."</p>
+    </div>
+    <div class="flex flex-wrap -m-4">
+      <div class="bg-[#dcf0dd] rounded-lg shadow-lg lg:w-1/4 md:w-1/2">
+        <div class="h-full flex flex-col items-center  text-center">
+          <img alt="team" class="flex-shrink-0 rounded-lg  h-55 object-cover object-center mb-4" src="image/a79670c2-9241-4ad5-930d-b4e840d2e20f.png">
+          <div class="w-full">
+            <h2 class="title-font font-medium text-lg text-gray-900">Alper Kamu</h2>
+            <h3 class="text-gray-500 mb-3">Home services</h3>
+            <p class="mb-4">🏡 Our Home Services Team is here to make your life easier! 🛠️ With skilled professionals and trusted services, we keep your home clean, safe, and comfortable. 💙✨ Your comfort is our priority!</p>
+            <span class="inline-flex">
+              <a class="text-gray-500">
+                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+                  <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
+                </svg>
+              </a>
+              <a class="ml-2 text-gray-500">
+                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+                  <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
+                </svg>
+              </a>
+              <a class="ml-2 text-gray-500">
+                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+                  <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"></path>
+                </svg>
+              </a>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="p-4 lg:w-1/4 md:w-1/2">
+        <div class="h-full rounded-lg shadow-lg bg-[#dcf0dd] flex flex-col items-center text-center">
+          <img alt="team" class="flex-shrink-0 rounded-lg  h-55 object-cover object-center mb-4" src="image/ksjdkasjda.png">
+          <div class="w-full">
+            <h2 class="title-font font-medium text-lg text-gray-900">Holden Caulfield</h2>
+            <h3 class="text-gray-500 mb-3">Education</h3>
+            <p class="mb-4">📚 Our Education Team is dedicated to making learning easier and more enjoyable! 🎓 With passionate teachers and expert guidance, we help students grow, learn, and achieve their dreams. 🌟✨</p>
+            <span class="inline-flex">
+              <a class="text-gray-500">
+                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+                  <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
+                </svg>
+              </a>
+              <a class="ml-2 text-gray-500">
+                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+                  <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
+                </svg>
+              </a>
+              <a class="ml-2 text-gray-500">
+                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+                  <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"></path>
+                </svg>
+              </a>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="p-4 lg:w-1/4 md:w-1/2">
+        <div class="h-full rounded-lg shadow-lg bg-[#dcf0dd]  flex flex-col items-center text-center">
+          <img alt="team" class="flex-shrink-0 rounded-lg  h-55 object-cover object-center mb-4" src="image/3714fbf5-0807-4332-8693-b224abe85216.png">
+          <div class="w-full">
+            <h2 class="title-font font-medium text-lg text-gray-900">Atticus Finch</h2>
+            <h3 class="text-gray-500 mb-3">Bills & Top-ups</h3>
+            <p class="mb-4">Pay your bills and recharge your mobile balance easily in one place. Enjoy fast, secure, and hassle-free payments with Sahulat. ⚡📱</p>
+            <span class="inline-flex">
+              <a class="text-gray-500">
+                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+                  <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
+                </svg>
+              </a>
+              <a class="ml-2 text-gray-500">
+                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+                  <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
+                </svg>
+              </a>
+              <a class="ml-2 text-gray-500">
+                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+                  <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"></path>
+                </svg>
+              </a>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="p-4 lg:w-1/4 md:w-1/2">
+        <div class="h-full rounded-lg shadow-lg flex bg-[#dcf0dd]  flex-col items-center text-center">
+          <img alt="team" class="flex-shrink-0 rounded-lg  h-56 object-cover object-center mb-4" src="image/fada8c04-2fc1-4f1c-82bd-52d0433e98df.png">
+          <div class="w-full">
+            <h2 class="title-font font-medium text-lg text-gray-900">Henry Letham</h2>
+            <h3 class="text-gray-500 mb-3">Health Care</h3>
+            <p class="mb-4">Get access to healthcare services, medical guidance, and wellness support. Take care of yourself and your family with Sahulat. 🩺💊</p>
+            <span class="inline-flex">
+              <a class="text-gray-500">
+                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+                  <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
+                </svg>
+              </a>
+              <a class="ml-2 text-gray-500">
+                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+                  <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
+                </svg>
+              </a>
+              <a class="ml-2 text-gray-500">
+                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+                  <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"></path>
+                </svg>
+              </a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- provider  -->
+
+  <!-- Header -->
+    <header class="bg-[#123B55] text-white py-6 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h1 class="text-3xl font-bold">🌟 Sahulat</h1>
+            <p class="text-gray-200 mt-2">
+                Find Trusted Service Providers Near You
+            </p>
+        </div>
+    </header>
+
+
+    <section class="max-w-7xl mx-auto px-6 py-16">
+
+    <!-- Heading -->
+    <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-slate-800">
+            Our Service Providers
+        </h2>
+        <p class="text-gray-500 mt-3">
+            Find trusted professionals for your daily needs.
+        </p>
+    </div>
+
+    <!-- Filters -->
+    <div class="flex flex-wrap gap-4 mb-10 justify-center">
+
+        <select class="p-3 rounded-lg border border-gray-300 w-64">
+            <option>All Categories</option>
+            <option>Plumber</option>
+            <option>Electrician</option>
+            <option>Home Cleaning</option>
+            <option>Tutor</option>
+        </select>
+
+        <select class="p-3 rounded-lg border border-gray-300 w-64">
+            <option>All Areas</option>
+            <option>DHA</option>
+            <option>Clifton</option>
+            <option>Gulshan</option>
+            <option>Johar</option>
+        </select>
+
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+
+   
+        <!-- Card 1 -->
+        <div class=" rounded-2xl p-7 shadow-md hover:shadow-xl hover:-translate-y-2 transition">
+            <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center text-3xl mb-5">📚</div>
+            <div class="flex justify-between items-center">
+                <h3 class="text-xl font-bold text-slate-800">Ayesha Noor</h3>
+                <span class="bg-green-100 text-green-700 text-xs px-3 py-1 rounded-full">✓ Verified</span>
+            </div>
+            <p class="text-blue-600 font-semibold mt-3">Home Tutor</p>
+            <p class="text-gray-500 mt-3">📍 DHA, Gulshan</p>
+            <p class="text-yellow-500 font-bold mt-3">⭐ 4.7 / 5</p>
+            <button class="bg-[#123B55] text-white w-full py-3 rounded-lg mt-6 hover:bg-blue-800">View Profile</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class=" rounded-2xl p-7 shadow-md hover:shadow-xl hover:-translate-y-2 transition">
+            <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center text-3xl mb-5">🔨</div>
+            <div class="flex justify-between items-center">
+                <h3 class="text-xl font-bold text-slate-800">Hamza Ali</h3>
+                <span class="bg-green-100 text-green-700 text-xs px-3 py-1 rounded-full">✓ Verified</span>
+            </div>
+            <p class="text-blue-600 font-semibold mt-3">Plumber</p>
+            <p class="text-gray-500 mt-3">📍 Johar, PECHS</p>
+            <p class="text-yellow-500 font-bold mt-3">⭐ 4.6 / 5</p>
+            <button class="bg-[#123B55] text-white w-full py-3 rounded-lg mt-6 hover:bg-blue-800">View Profile</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class=" rounded-2xl p-7 shadow-md hover:shadow-xl hover:-translate-y-2 transition">
+            <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center text-3xl mb-5">💡</div>
+            <div class="flex justify-between items-center">
+                <h3 class="text-xl font-bold text-slate-800">Fatima Ahmed</h3>
+                <span class="bg-green-100 text-green-700 text-xs px-3 py-1 rounded-full">✓ Verified</span>
+            </div>
+            <p class="text-blue-600 font-semibold mt-3">Electrician</p>
+            <p class="text-gray-500 mt-3">📍 DHA, Clifton</p>
+            <p class="text-yellow-500 font-bold mt-3">⭐ 4.8 / 5</p>
+            <button class="bg-[#123B55] text-white w-full py-3 rounded-lg mt-6 hover:bg-blue-800">View Profile</button>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- Provider Cards -->
+        <div id="providerGrid"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        </div>
+
+    </section>
+
+
+    <section class="max-w-5xl mx-auto px-5 py-12">
+
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+
+            <!-- Profile Header -->
+            <div class="bg-blue-900 text-white p-8">
+
+                <div class="flex flex-col md:flex-row items-center gap-6">
+
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300"
+                    class="w-32 h-32 rounded-full object-cover border-4 border-white">
+
+                    <div>
+                        <h2 class="text-3xl font-bold">
+                            Ahmed Khan
+                        </h2>
+
+                        <p class="text-blue-200 mt-2">
+                            Professional Electrician
+                        </p>
+
+                        <p class="mt-3 text-yellow-300">
+                            ★★★★★ 4.9 Rating
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Details -->
+            <div class="p-8">
+
+                <h2 class="text-2xl font-bold text-gray-800 mb-4">
+                    About Service Provider
+                </h2>
+
+                <p class="text-gray-600 leading-7 mb-8">
+                    Ahmed Khan is an experienced electrician
+                    providing professional electrical services.
+                    He offers reliable home wiring, repair and
+                    installation services.
+                </p>
+
+                <!-- Information Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+
+                    <div class="bg-blue-50 p-6 rounded-xl">
+                        <h3 class="font-bold text-blue-900">
+                            Experience
+                        </h3>
+                        <p class="text-gray-600 mt-3">
+                            5+ Years
+                        </p>
+                    </div>
+
+                    <div class="bg-blue-50 p-6 rounded-xl">
+                        <h3 class="font-bold text-blue-900">
+                            Price Range
+                        </h3>
+                        <p class="text-gray-600 mt-3">
+                            Rs. 1,000 - 5,000
+                        </p>
+                    </div>
+
+                    <div class="bg-blue-50 p-6 rounded-xl">
+                        <h3 class="font-bold text-blue-900">
+                            Areas Served
+                        </h3>
+                        <p class="text-gray-600 mt-3">
+                            Karachi, Gulshan, DHA
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Services -->
+                <h2 class="text-2xl font-bold mt-10 mb-5">
+                    Services Offered
+                </h2>
+
+                <div class="flex flex-wrap gap-3">
+
+                    <span class="bg-gray-100 px-4 py-2 rounded-full">
+                        Home Wiring
+                    </span>
+
+                    <span class="bg-gray-100 px-4 py-2 rounded-full">
+                        Electrical Repair
+                    </span>
+
+                    <span class="bg-gray-100 px-4 py-2 rounded-full">
+                        Fan Installation
+                    </span>
+
+                    <span class="bg-gray-100 px-4 py-2 rounded-full">
+                        Light Installation
+                    </span>
+
+                </div>
+
+                <!-- Book Button -->
+                <div class="mt-10 text-center">
+
+                    <a href="#"
+                    class="inline-block bg-blue-900 text-white
+                    px-12 py-4 rounded-xl font-bold
+                    hover:bg-blue-700 transition duration-300">
+
+                        Book Now
+
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+  
+
+  <!-- booking form -->
+
+  <center>
+        <div class="bg-white w-full max-w-xl p-8 rounded-2xl shadow-lg">
+
+    <h1 class="text-3xl font-bold text-center text-blue-900 mb-2">
+      Book Your Service
+    </h1>
+
+    <p class="text-gray-500 text-center mb-7">
+      Fill in your details to book a service.
+    </p>
+
+    <form action="#" method="POST" class="space-y-5">
+
+      <!-- Name -->
+      <div>
+        <label class="block font-semibold mb-2">Full Name</label>
+        <input type="text" required minlength="3"
+          placeholder="Enter your name"
+          class="w-full border border-gray-300 rounded-lg p-3 outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+
+      <!-- Phone -->
+      <div>
+        <label class="block font-semibold mb-2">Phone Number</label>
+        <input type="tel" required pattern="03[0-9]{9}"
+          placeholder="03XXXXXXXXX"
+          title="Enter a valid 11-digit Pakistani mobile number"
+          class="w-full border border-gray-300 rounded-lg p-3 outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+
+      <!-- Area -->
+      <div>
+        <label class="block font-semibold mb-2">Your Area</label>
+        <input type="text" required
+          placeholder="Enter your area"
+          class="w-full border border-gray-300 rounded-lg p-3 outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+
+      <!-- Date -->
+      <div>
+        <label class="block font-semibold mb-2">Booking Date</label>
+        <input type="date" required
+          class="w-full border border-gray-300 rounded-lg p-3 outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+
+      <!-- Time Slot -->
+      <div>
+        <label class="block font-semibold mb-2">Select Time Slot</label>
+        <select required
+          class="w-full border border-gray-300 rounded-lg p-3 outline-none focus:ring-2 focus:ring-blue-500">
+          <option value="">Choose a time</option>
+          <option>09:00 AM - 11:00 AM</option>
+          <option>11:00 AM - 01:00 PM</option>
+          <option>02:00 PM - 04:00 PM</option>
+          <option>04:00 PM - 06:00 PM</option>
+        </select>
+      </div>
+
+      <!-- Notes -->
+      <div>
+        <label class="block font-semibold mb-2">Additional Notes</label>
+        <textarea required minlength="5" rows="4"
+          placeholder="Write your requirements..."
+          class="w-full border border-gray-300 rounded-lg p-3 outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit"
+        class="w-full bg-blue-900 text-white py-3 rounded-lg font-bold hover:bg-blue-700 transition">
+        Confirm Booking
+      </button>
+
+      <p class="text-center text-sm text-green-600 font-medium">
+        ✓ Please check your details before submitting.
+      </p>
+
+    </form>
+  </div>
+
+  </center>
+
+  <!-- my  booking -->
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-blue-700 to-green-600 text-white p-5">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold">Sahulat.</h1>
+            <h2 class="font-medium">My Bookings</h2>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto p-6">
+
+        <!-- Heading -->
+        <div class="mb-8">
+            <h1 class="text-3xl font-bold text-slate-800">
+                My Bookings
+            </h1>
+            <p class="text-slate-500 mt-2">
+                Manage and track your service bookings.
+            </p>
+        </div>
+
+  
+
+        <!-- Booking Cards -->
+        <div class="grid md:grid-cols-2 gap-6">
+
+            <!-- Booking 1 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <div class="flex justify-between items-center mb-5">
+                    <h2 class="text-xl font-bold text-slate-800">
+                        Home Cleaning
+                    </h2>
+                    <span class="bg-yellow-100 text-yellow-700 px-4 py-1 rounded-full text-sm font-semibold">
+                        Pending
+                    </span>
+                </div>
+
+                <p class="text-slate-500 mb-2">👤 Provider: Ali Ahmed</p>
+                <p class="text-slate-500 mb-2">📅 Date: 10 December 2026</p>
+                <p class="text-slate-500 mb-5">💰 Price: Rs. 2500</p>
+
+                <button class="bg-blue-600 text-white px-5 py-2 rounded-lg">
+                    View Details
+                </button>
+            </div>
+
+            <!-- Booking 2 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <div class="flex justify-between items-center mb-5">
+                    <h2 class="text-xl font-bold text-slate-800">
+                        Electrician
+                    </h2>
+                    <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-semibold">
+                        Confirmed
+                    </span>
+                </div>
+
+                <p class="text-slate-500 mb-2">👤 Provider: Usman Khan</p>
+                <p class="text-slate-500 mb-2">📅 Date: 12 December 2026</p>
+                <p class="text-slate-500 mb-5">💰 Price: Rs. 1500</p>
+
+                <button class="bg-blue-600 text-white px-5 py-2 rounded-lg">
+                    View Details
+                </button>
+            </div>
+
+            <!-- Booking 3 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <div class="flex justify-between items-center mb-5">
+                    <h2 class="text-xl font-bold text-slate-800">
+                        Plumbing
+                    </h2>
+                    <span class="bg-green-100 text-green-700 px-4 py-1 rounded-full text-sm font-semibold">
+                        Completed
+                    </span>
+                </div>
+
+                <p class="text-slate-500 mb-2">👤 Provider: Hassan Ali</p>
+                <p class="text-slate-500 mb-2">📅 Date: 14 December 2026</p>
+                <p class="text-slate-500 mb-5">💰 Price: Rs. 2000</p>
+
+                <button class="bg-green-600 text-white px-5 py-2 rounded-lg">
+                    Completed
+                </button>
+            </div>
+
+            <!-- Booking 4 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <div class="flex justify-between items-center mb-5">
+                    <h2 class="text-xl font-bold text-slate-800">
+                        AC Repair
+                    </h2>
+                    <span class="bg-red-100 text-red-700 px-4 py-1 rounded-full text-sm font-semibold">
+                        Cancelled
+                    </span>
+                </div>
+
+                <p class="text-slate-500 mb-2">👤 Provider: Ahmed Raza</p>
+                <p class="text-slate-500 mb-2">📅 Date: 15 December 2026</p>
+                <p class="text-slate-500 mb-5">💰 Price: Rs. 3000</p>
+
+                <button class="bg-slate-400 text-white px-5 py-2 rounded-lg">
+                    Cancelled
+                </button>
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- Footer -->
+   <footer class="bg-[#048025] text-white text-center py-6">
+        <p>© 2026 Sahulat. All Rights Reserved.</p>
+    </footer>
+
+
+</body>
+</html>
